@@ -1,0 +1,7 @@
+Artificial Intelligence is a field of computer science that focuses on creating intelligent machines.
+
+Machine Learning is a subset of AI that allows systems to learn from data.
+
+Deep Learning is a subset of Machine Learning that uses neural networks.
+
+Python is a popular programming language used in data science and AI.
